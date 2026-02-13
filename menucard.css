@@ -1,0 +1,38 @@
+.italianmenu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(0deg, rgba(71, 13, 13, 0.7), rgba(74, 18, 18, 0.7)), url("./Bilder/hero.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+}
+.fastfood {
+    display: flex;
+    flex-direction: column;
+    font-weight:bold;
+    color: white;
+}
+.heading {
+  font-family: cursive;
+  color: white;
+}
+.container {
+  position: relative;
+  display: inline-block;
+}
+
+.hidden-image {
+  display: none; 
+  width: 150px;
+  position: absolute;
+  top: 100%;
+  left: 0;
+}
+
+.hover-title:hover + .hidden-image {
+  display: block;
+}
+
